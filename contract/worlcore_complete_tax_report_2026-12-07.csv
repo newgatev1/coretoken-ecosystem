@@ -1,0 +1,68 @@
+﻿WORLCORE TRADE / ETHERPULSE — COMPLETE TAX & RECORD-KEEPING PACKAGE
+Generated At (UTC),2026-12-07T03:48:18.916Z
+Account,joaquine leonardo,Email,joaquineleonardo@gmail.com
+User UID,ghEce0gBZeXaQLl1G5GWb8TTNW72,Wallet Address,0x46ed4efa64e7c17d220ae5aa8bac6ae1457ac683
+Disclaimer,Simulated paper trading & testnet ecosystem records for tax modeling and record-keeping.
+
+SECTION 1: PORTFOLIO VALUATION & PERFORMANCE SUMMARY
+Current Net Equity (USD),151903.08
+30D Start Equity (USD),112687.97
+30D Net Change (USD),39215.11
+30D Return (%),34.8
+Total Trade Executions,4
+Total Buy Cost Basis (USD),95544.49
+Total Sell Proceeds (USD),3664.23
+Reported Realized PnL (USD),0
+Total CT Rewards Claimed (CT),3000
+
+SECTION 2: ASSET HOLDINGS
+Asset Name,Symbol,Category,Quantity / Balance,Mark Price (USD),Market Value (USD),Allocation (%)
+USD Cash Reserve,USD,Simulated Fiat,8119.73,1,8119.73,5.35
+CoreToken (EtherPulse),CT,ERC-20 Utility,72065.88,1.8423,132766.97,87.4
+Ethereum,ETH,Layer 1 Crypto,7.5,1468.85,11016.38,7.25
+
+SECTION 3: PORTFOLIO DAILY PERFORMANCE (30D)
+Date (YYYY-MM-DD),Closing Equity (USD),Daily Change (USD),Daily Shift (%),Cumulative Return (%)
+2026-11-08,112687.97,0,0,0
+2026-11-09,111335.71,-1352.26,-1.2,-1.2
+2026-11-10,114007.77,2672.06,2.4,1.17
+2026-11-11,116059.91,2052.14,1.8,2.99
+2026-11-12,115363.55,-696.36,-0.6,2.37
+2026-11-13,118939.82,3576.27,3.1,5.55
+2026-11-14,120723.92,1784.1,1.5,7.13
+2026-11-15,118430.16,-2293.76,-1.9,5.1
+2026-11-16,119377.6,947.44,0.8,5.94
+2026-11-17,122600.8,3223.2,2.7,8.8
+2026-11-18,120884.39,-1716.41,-1.4,7.27
+2026-11-19,123543.84,2659.45,2.2,9.63
+2026-11-20,125891.18,2347.34,1.9,11.72
+2026-11-21,124884.05,-1007.13,-0.8,10.82
+2026-11-22,129254.99,4370.94,3.5,14.7
+2026-11-23,130806.05,1551.06,1.2,16.08
+2026-11-24,128843.96,-1962.09,-1.5,14.34
+2026-11-25,132451.59,3607.63,2.8,17.54
+2026-11-26,133113.85,662.26,0.5,18.13
+2026-11-27,131649.59,-1464.26,-1.1,16.83
+2026-11-28,135862.38,4212.79,3.2,20.57
+2026-11-29,138307.9,2445.52,1.8,22.74
+2026-11-30,135403.44,-2904.46,-2.1,20.16
+2026-12-01,141090.38,5686.94,4.2,25.2
+2026-12-02,143206.74,2116.36,1.5,27.08
+2026-12-03,141917.88,-1288.86,-0.9,25.94
+2026-12-04,145607.74,3689.86,2.6,29.21
+2026-12-05,150121.58,4513.84,3.1,33.22
+2026-12-06,149070.73,-1050.85,-0.7,32.29
+2026-12-07,151903.08,2832.35,1.9,34.8
+
+"SECTION 4: UNIFIED TRANSACTION LEDGER (TRADES, REWARDS & NFTS)"
+Record Category,Transaction ID,Timestamp (UTC ISO),Date (YYYY-MM-DD),Asset / Pair,Action / Side,Execution Type,Quantity,Unit Price (USD),Gross Value (USD),Fee (USD),Net Cost Basis / Proceeds (USD),Realized PnL (USD),Tax Event Classification,Status,Reference / Notes
+TRADE,ORD-gpJZWYhqnzWIaITtnoC8,2026-12-07T03:46:29.486Z,2026-12-07,CT/USDT,BUY,LIMIT,4406.66,1.8426,8119.71,0,-8119.71,0,Acquisition / Cost Basis,OPEN,Simulated Paper Execution (Zero Real Financial Risk)
+TRADE,ORD-VN9PS5gPkS7lCA97PrZs,2026-12-07T03:45:30.822Z,2026-12-07,ETH/USDT,SELL,LIMIT,2.5,1465.69,3664.23,0,3664.23,0,Disposal / Gross Proceeds,OPEN,Simulated Paper Execution (Zero Real Financial Risk)
+TRADE,ORD-WJynDuaPnfQqYGsK0htH,2026-12-07T03:44:32.203Z,2026-12-07,SOL/USDT,BUY,MARKET,204.6415,61.45,12575.22,0,-12575.22,0,Acquisition / Cost Basis,FILLED,Simulated Paper Execution (Zero Real Financial Risk)
+TRADE,ORD-OtB0CMLbNpR5MN4jGZrs,2026-12-07T03:43:54.502Z,2026-12-07,CT/USDT,BUY,MARKET,40659.22,1.8409,74849.56,0,-74849.56,0,Acquisition / Cost Basis,FILLED,Simulated Paper Execution (Zero Real Financial Risk)
+REWARD_CLAIM,REW-26,2026-12-07T03:41:55.624Z,2026-12-07,CT (CoreToken),CLAIM,CAMPAIGN_REWARD,1000,1.8423,1842.3,0,1842.3,0,Ordinary Income / Incentive Credit (Simulated),CREDITED,Campaign: institutional_volume (+1000 pts)
+REWARD_CLAIM,REW-25,2026-12-07T03:41:54.125Z,2026-12-07,CT (CoreToken),CLAIM,CAMPAIGN_REWARD,350,1.8423,644.81,0,644.81,0,Ordinary Income / Incentive Credit (Simulated),CREDITED,Campaign: security_master (+350 pts)
+REWARD_CLAIM,REW-24,2026-12-07T03:41:52.706Z,2026-12-07,CT (CoreToken),CLAIM,CAMPAIGN_REWARD,400,1.8423,736.92,0,736.92,0,Ordinary Income / Incentive Credit (Simulated),CREDITED,Campaign: portfolio_builder (+400 pts)
+REWARD_CLAIM,REW-23,2026-12-07T03:41:47.767Z,2026-12-07,CT (CoreToken),CLAIM,CAMPAIGN_REWARD,500,1.8423,921.15,0,921.15,0,Ordinary Income / Incentive Credit (Simulated),CREDITED,Campaign: connect_wallet (+250 pts)
+REWARD_CLAIM,REW-22,2026-12-07T03:27:47.376Z,2026-12-07,CT (CoreToken),CLAIM,CAMPAIGN_REWARD,250,1.8423,460.57,0,460.57,0,Ordinary Income / Incentive Credit (Simulated),CREDITED,Campaign: first_paper_trade (+250 pts)
+REWARD_CLAIM,REW-21,2026-12-07T03:27:43.588Z,2026-12-07,CT (CoreToken),CLAIM,CAMPAIGN_REWARD,500,1.8423,921.15,0,921.15,0,Ordinary Income / Incentive Credit (Simulated),CREDITED,Campaign: welcome_ct (+500 pts)
