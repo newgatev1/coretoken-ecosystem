@@ -1,2 +1,111 @@
 <!doctype html>
-<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="theme-color" content="#101318"/><meta name="description" content="WorldCore — explore a modern virtual 3D digital art and NFT gallery."/><title>WorldCore — Virtual 3D Gallery</title></head><body><div id="root"></div><script type="module" src="/src/main.jsx"></script></body></html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101318" />
+    <meta name="description" content="Explore the COREToken ecosystem: an ERC-20 project in development on Ethereum." />
+    <title>COREToken Ecosystem</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: #101318;
+        color: #f3f5f7;
+        font-synthesis: none;
+        text-rendering: optimizeLegibility;
+        --muted: #a4acb9;
+        --line: #2b303a;
+        --accent: #a8f0c6;
+      }
+
+      * { box-sizing: border-box; }
+      body { margin: 0; min-width: 320px; }
+      a { color: inherit; }
+      .wrap { width: min(1080px, calc(100% - 40px)); margin: 0 auto; }
+      header { height: 76px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+      .brand { display: flex; align-items: center; gap: 11px; text-decoration: none; font-weight: 700; letter-spacing: .02em; }
+      .mark { display: grid; width: 34px; height: 34px; place-items: center; border-radius: 10px; background: var(--accent); color: #101c17; font-size: 15px; }
+      nav { display: flex; gap: 25px; color: var(--muted); font-size: 14px; }
+      nav a { text-decoration: none; }
+      nav a:hover, .text-link:hover { color: var(--accent); }
+      main { padding: 78px 0 70px; }
+      .eyebrow { color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+      h1 { max-width: 760px; margin: 18px 0; font-size: clamp(42px, 7vw, 76px); line-height: 1.04; letter-spacing: -.055em; }
+      .intro { max-width: 640px; margin: 0; color: var(--muted); font-size: 18px; line-height: 1.7; }
+      .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+      .button { display: inline-flex; min-height: 46px; align-items: center; justify-content: center; padding: 0 18px; border: 1px solid var(--line); border-radius: 8px; text-decoration: none; font-size: 14px; font-weight: 650; }
+      .button.primary { border-color: var(--accent); background: var(--accent); color: #101c17; }
+      .button:hover { transform: translateY(-1px); }
+      .status { display: inline-flex; align-items: center; gap: 9px; margin-top: 42px; color: var(--muted); font-size: 13px; }
+      .status::before { width: 8px; height: 8px; border-radius: 50%; background: #f0c36b; content: ""; }
+      .section-heading { margin: 0 0 20px; font-size: 22px; letter-spacing: -.02em; }
+      .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+      .card { min-height: 150px; padding: 22px; border: 1px solid var(--line); border-radius: 12px; background: #15191f; }
+      .card-label { color: var(--muted); font-size: 13px; }
+      .card-value { margin-top: 16px; font-size: 21px; font-weight: 650; }
+      .card-detail { margin-top: 7px; color: var(--muted); font-size: 13px; }
+      .ecosystem { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; margin-top: 72px; padding-top: 32px; border-top: 1px solid var(--line); }
+      .ecosystem p { margin: 0; color: var(--muted); line-height: 1.7; }
+      .text-link { display: inline-block; margin-top: 18px; color: var(--accent); font-size: 14px; text-decoration: none; }
+      footer { padding: 24px 0 32px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
+      @media (max-width: 650px) {
+        .wrap { width: min(100% - 32px, 1080px); }
+        header { height: 66px; }
+        nav { gap: 14px; font-size: 12px; }
+        main { padding: 58px 0; }
+        .cards, .ecosystem { grid-template-columns: 1fr; }
+        .cards { gap: 10px; }
+        .card { min-height: 0; }
+        .ecosystem { gap: 28px; margin-top: 52px; }
+      }
+      @media (max-width: 390px) { nav { gap: 9px; } nav a { font-size: 11px; } }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <a class="brand" href="#top" aria-label="COREToken home"><span class="mark" aria-hidden="true">C</span> COREToken</a>
+        <nav aria-label="Main navigation">
+          <a href="#token">Token</a>
+          <a href="#ecosystem">Ecosystem</a>
+          <a href="https://github.com/newgatev1/coretoken-ecosystem">GitHub</a>
+        </nav>
+      </header>
+
+      <main id="top">
+        <p class="eyebrow">COREToken ecosystem</p>
+        <h1>A foundation for a more connected digital economy.</h1>
+        <p class="intro">COREToken (CT) is an Ethereum-based token project exploring digital payments, membership and rewards, NFT experiences, and community governance.</p>
+        <div class="actions">
+          <a class="button primary" href="#token">Explore the project</a>
+          <a class="button" href="https://github.com/newgatev1/coretoken-ecosystem">View on GitHub</a>
+        </div>
+        <p class="status">Under development — not deployed</p>
+
+        <section id="token" aria-labelledby="token-heading">
+          <h2 class="section-heading" id="token-heading">Token overview</h2>
+          <div class="cards">
+            <article class="card"><div class="card-label">Network</div><div class="card-value">Ethereum</div><div class="card-detail">Development network: Sepolia</div></article>
+            <article class="card"><div class="card-label">Token standard</div><div class="card-value">ERC-20</div><div class="card-detail">18 decimal places</div></article>
+            <article class="card"><div class="card-label">Maximum supply</div><div class="card-value">100,000,000 CT</div><div class="card-detail">Additional minting is not supported</div></article>
+          </div>
+        </section>
+
+        <section class="ecosystem" id="ecosystem" aria-labelledby="ecosystem-heading">
+          <div>
+            <h2 class="section-heading" id="ecosystem-heading">Built for an evolving ecosystem</h2>
+            <p>Planned areas of exploration include digital payments, membership and rewards, an NFT marketplace, and community governance. These are project goals, not currently available services.</p>
+          </div>
+          <div>
+            <h2 class="section-heading">Open development</h2>
+            <p>The project is under development. Review the source and follow progress in the repository. No token contract is currently deployed.</p>
+            <a class="text-link" href="https://github.com/newgatev1/coretoken-ecosystem/blob/main/contract/coreToken.sol">Review the contract source <span aria-hidden="true">→</span></a>
+          </div>
+        </section>
+      </main>
+
+      <footer>COREToken (CT) · Project information only. This page does not represent an offer to buy or sell tokens.</footer>
+    </div>
+  </body>
+</html>
