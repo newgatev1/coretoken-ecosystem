@@ -5,8 +5,8 @@
   "description": "COREToken (CT)",
   "type": "module",
   "scripts": {
-    "compile": "hardhat --config contract/contract/hardhat.config.js compile",
-    "test": "hardhat --config contract/contract/hardhat.config.js test",
+    "compile": "hardhat compile",
+    "test": "hardhat test",
     "deploy:sepolia": "hardhat --config contract/contract/hardhat.config.js run scripts/deploy.js --network sepolia",
     "clean": "hardhat --config contract/contract/hardhat.config.js clean"
   },
