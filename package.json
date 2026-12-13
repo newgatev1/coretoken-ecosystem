@@ -2,19 +2,20 @@
   "name": "coretoken-ecosystem",
   "version": "1.0.0",
   "private": true,
-  "description": "WORLCORE TOKEN (WCT) - ERC20 Sepolia Testnet",
+  "description": "COREToken (CT)",
+  "type": "module",
   "scripts": {
-    "compile": "hardhat compile",
-    "test": "hardhat test",
-    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
-    "clean": "hardhat clean"
+    "compile": "hardhat --config contract/contract/hardhat.config.js compile",
+    "test": "hardhat --config contract/contract/hardhat.config.js test",
+    "deploy:sepolia": "hardhat --config contract/contract/hardhat.config.js run scripts/deploy.js --network sepolia",
+    "clean": "hardhat --config contract/contract/hardhat.config.js clean"
   },
   "devDependencies": {
-    "@nomicfoundation/hardhat-toolbox": "^6.0.0",
-    "hardhat": "^2.26.0"
+    "@nomicfoundation/hardhat-toolbox-mocha-ethers": "^4.0.0",
+    "hardhat": "^3.22.0"
   },
   "dependencies": {
-    "@openzeppelin/contracts": "^5.4.0",
+    "@openzeppelin/contracts": "^5.6.1",
     "dotenv": "^16.4.5"
   }
 }

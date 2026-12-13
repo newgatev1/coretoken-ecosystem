@@ -29,8 +29,7 @@ jobs:
         run: npm ci
 
       - name: Compile Smart Contracts
-        run: npx hardhat compile
+        run: npm run compile
 
       - name: Run Contract Tests
-        run: npx hardhat test
-  
+        run: npm test
